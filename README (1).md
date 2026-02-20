@@ -42,3 +42,37 @@ The goal was to simulate a real-world company landing page with modern design st
 - ✅ Social Media Icons (Top 5 platforms)
 - ✅ Clean Layout Structure
 - ✅ Organized Folder Structure
+- 
+# 🎯 Internship Requirements Covered
+
+- Sticky Navbar
+- Service card hover animation
+- Footer with copyright + social icons
+- Clean UI
+- Professional design layout
+
+All requirements were implemented successfully.
+
+# Deployment
+
+The project is deployed on **Netlify** for live hosting and testing.
+
+#  Future Improvements
+
+- Add contact form backend integration
+- Add animations using AOS or Framer Motion
+- Improve accessibility
+- Optimize performance
+- Add dark mode toggle
+
+#  Author
+
+Rohan Gupta  
+Computer Science Engineering Student  
+First Internship Project  
+
+---
+
+## 📜 License
+
+This project was developed for educational and internship purposes.
