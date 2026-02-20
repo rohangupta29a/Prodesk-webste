@@ -57,6 +57,9 @@ All requirements were implemented successfully.
 
 The project is deployed on **Netlify** for live hosting and testing.
 
+# Image 
+![image alt](https://github.com/rohangupta29a/Prodesk-website/blob/2d64c9bcb64895ac13edfacd1e37e71ee9ec8542/Screenshot%202026-02-20%20182542.png)
+
 #  Future Improvements
 
 - Add contact form backend integration
@@ -76,3 +79,4 @@ First Internship Project
 ## 📜 License
 
 This project was developed for educational and internship purposes.
+
