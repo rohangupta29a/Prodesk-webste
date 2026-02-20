@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Advanced digital engineering and IT infrastructure visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1510511459019-5dee99c43dbf?q=80&w=1200",
+      "imageHint": "digital transformation"
+    },
+    {
+      "id": "service-seo",
+      "description": "SEO data visualization and analytics",
+      "imageUrl": "https://images.unsplash.com/photo-1686061594225-3e92c0cd51b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzZW8lMjBhbmFseXRpY3N8ZW58MHx8fHwxNzcxNTIzMjAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seo analytics"
+    },
+    {
+      "id": "service-web",
+      "description": "Modern web development code and design",
+      "imageUrl": "https://images.unsplash.com/photo-1624996752380-8ec242e0f85d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWIlMjBkZXZlbG9wbWVudHxlbnwwfHx8fDE3NzE0NjgxNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web development"
+    },
+    {
+      "id": "service-marketing",
+      "description": "Digital marketing strategy and social media",
+      "imageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkaWdpdGFsJTIwbWFya2V0aW5nfGVufDB8fHx8MTc3MTUyMzIwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital marketing"
+    },
+    {
+      "id": "app-logo",
+      "description": "Prodesk IT & Engineering Services Official Logo",
+      "imageUrl": "https://img1.wsimg.com/isteam/ip/83d5de90-a5eb-47d5-a7bd-5cd38cd4c0e1/blob-8d642d8.png/:/rs=w:400,h:400,cg:true,m/cr=w:400,h:400/qt=q:95",
+      "imageHint": "company logo"
+    }
+  ]
+}
